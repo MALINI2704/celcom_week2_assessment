@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 439 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(NovaTech IT Security Handbook) Tj
+T* (1. Password Standard: Passwords must be at least 14 characters long and include) Tj
+T* (uppercase letters, lowercase letters, numbers, and special symbols.) Tj
+T* (2. Multi-Factor Authentication \(MFA\): MFA is mandatory for email, GitHub, and cloud dashboards.) Tj
+T* (3. Laptop Encryption: All company laptops must have full-disk encryption enabled at all times.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 326 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(NovaTech IT Security Handbook - Page 2) Tj
+T* (4. Incident Reporting: Lost laptops or suspected phishing emails must be reported) Tj
+T* (to security@novatech.example within 1 hour of discovery.) Tj
+T* (5. Public Wi-Fi: Employees must connect to the company VPN whenever using public Wi-Fi.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000681 00000 n 
+0000000807 00000 n 
+0000001184 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1310
+%%EOF
